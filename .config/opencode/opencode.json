@@ -2,7 +2,10 @@
   "$schema": "https://opencode.ai/config.json",
   "plugins": [
     "@dietrichgebert/ponytail",
-    "@slkiser/opencode-quota"
+    "@slkiser/opencode-quota",
+    "github:jumbo-supermarkten/agentic-engineering-plugin-opencode",
+    "github:jumbo-supermarkten/agentic-engineering-catalog#main::path:opencode/jumbo-mcp-slack",
+    "github:jumbo-supermarkten/agentic-engineering-catalog#main::path:opencode/jumbo-skill-order-create-and-deliver-on-acc"
   ],
   "mcp": {
     "servers": {
@@ -21,11 +24,6 @@
         "command": [
           "/Users/emty/.local/bin/github-mcp-server-local"
         ],
-        "disabled": true
-      },
-      "slack": {
-        "type": "remote",
-        "url": "https://mcp.slack.com/mcp",
         "disabled": true
       },
       "tokensave": {
