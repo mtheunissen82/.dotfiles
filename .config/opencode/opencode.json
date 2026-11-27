@@ -5,20 +5,14 @@
     "@slkiser/opencode-quota",
     "github:jumbo-supermarkten/agentic-engineering-plugin-opencode",
     "github:jumbo-supermarkten/agentic-engineering-catalog#main::path:opencode/jumbo-mcp-slack",
-    "github:jumbo-supermarkten/agentic-engineering-catalog#main::path:opencode/jumbo-skill-order-create-and-deliver-on-acc"
+    "github:jumbo-supermarkten/agentic-engineering-catalog#main::path:opencode/jumbo-mcp-backstage",
+    "github:jumbo-supermarkten/agentic-engineering-catalog#main::path:opencode/jumbo-skill-oc-order-create-and-deliver-on-acc",
+    "github:jumbo-supermarkten/agentic-engineering-catalog#main::path:opencode/jumbo-mcp-datadog",
+    "github:jumbo-supermarkten/agentic-engineering-catalog#main::path:opencode/jumbo-mcp-atlassian",
+    "github:jumbo-supermarkten/agentic-engineering-catalog#main::path:opencode/jumbo-skill-gh-context-optimization"
   ],
   "mcp": {
     "servers": {
-      "atlassian": {
-        "type": "remote",
-        "url": "https://mcp.atlassian.com/v2/mcp",
-        "disabled": true
-      },
-      "datadog": {
-        "type": "remote",
-        "url": "https://mcp.datadoghq.com/v1/mcp",
-        "disabled": true
-      },
       "github": {
         "type": "local",
         "command": [
