@@ -29,71 +29,17 @@
       }
     }
   },
-  "providers": {
-    "github-copilot": {
-      "models": {
-        "claude-haiku-5.5": {
-          "variants": [
-            {
-              "id": "t0.2",
-              "body": {
-                "temperature": 0.2
-              }
-            }
-          ]
-        },
-        "claude-sonnet-5.5": {
-          "variants": [
-            {
-              "id": "t0.1",
-              "body": {
-                "temperature": 0.1
-              }
-            },
-            {
-              "id": "t0.2",
-              "body": {
-                "temperature": 0.2
-              }
-            },
-            {
-              "id": "t0.25",
-              "body": {
-                "temperature": 0.25
-              }
-            },
-            {
-              "id": "t0.85",
-              "body": {
-                "temperature": 0.85
-              }
-            }
-          ]
-        },
-        "claude-opus-5.5": {
-          "variants": [
-            {
-              "id": "t0.1",
-              "body": {
-                "temperature": 0.1
-              }
-            }
-          ]
-        }
-      }
-    }
-  },
   "default_agent": "plan",
   "agents": {
     "plan": {
       "description": "System design, architeture and complex reasoning",
       "mode": "primary",
-      "model": "github-copilot/claude-opus-5.5#t0.1"
+      "model": "github-copilot/claude-opus-5.5#xhigh"
     },
     "build": {
       "description": "Solution implementer",
       "mode": "primary",
-      "model": "github-copilot/claude-opus-5.5#t0.1"
+      "model": "github-copilot/claude-opus-5.5#high"
     }
   },
   "instructions": [

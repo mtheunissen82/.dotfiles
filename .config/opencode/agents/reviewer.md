@@ -1,7 +1,7 @@
 ---
 description: Senior engineer code review
 mode: subagent
-model: github-copilot/gpt-6-astra#high
+model: github-copilot/gpt-6-astra#xhigh
 permissions:
   - action: edit
     resource: "*"
