@@ -9,7 +9,8 @@
     "github:jumbo-supermarkten/agentic-engineering-catalog#main::path:opencode/jumbo-skill-oc-order-create-and-deliver-on-acc",
     "github:jumbo-supermarkten/agentic-engineering-catalog#main::path:opencode/jumbo-mcp-datadog",
     "github:jumbo-supermarkten/agentic-engineering-catalog#main::path:opencode/jumbo-mcp-atlassian",
-    "github:jumbo-supermarkten/agentic-engineering-catalog#main::path:opencode/jumbo-skill-gh-context-optimization"
+    "github:jumbo-supermarkten/agentic-engineering-catalog#main::path:opencode/jumbo-skill-gh-context-optimization",
+    "github:jumbo-supermarkten/agentic-engineering-catalog#main::path:opencode/jumbo-bundle-team-order-delivery"
   ],
   "mcp": {
     "servers": {
